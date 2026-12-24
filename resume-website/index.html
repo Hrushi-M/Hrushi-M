@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hrushikesh M | BCA Student, Web Development and AI</title>
+<meta name="description" content="Hrushikesh M is a BCA student in Mysuru building web and AI prototypes. Two-time hackathon podium finisher, open to internships and part-time roles.">
+<meta name="author" content="Hrushikesh M">
+<meta name="color-scheme" content="light dark">
+<script src="theme.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- After deploying, set this to your real address, e.g. https://hrushikesh.pages.dev/ -->
+<link rel="canonical" href="https://example.pages.dev/">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Hrushikesh M | Web Development and AI">
+<meta property="og:description" content="BCA student in Mysuru building web and AI prototypes. Open to internships and part-time roles.">
+<meta property="og:url" content="https://example.pages.dev/">
+<meta property="og:image" content="https://example.pages.dev/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hrushikesh M",
+  "jobTitle": "BCA Student, Web Development and AI",
+  "address": { "@type": "PostalAddress", "addressLocality": "Mysuru", "addressRegion": "Karnataka", "addressCountry": "IN" },
+  "email": "mailto:hrushi16mysore@gmail.com",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "NIE First Grade College, Mysuru" },
+  "sameAs": [
+    "https://github.com/Hrushi-M",
+    "https://www.linkedin.com/in/hrushikesh-m-b063a23b7"
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #f7f6f3;
+    --surface: #ffffff;
+    --ink: #1b1d21;
+    --muted: #5c6370;
+    --line: #e4e1da;
+    --accent: #1f5f5b;
+    --accent-soft: #e6efee;
+    --radius: 14px;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  :root[data-theme="light"] { color-scheme: light; }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #121417;
+    --surface: #1a1d21;
+    --ink: #e9e7e2;
+    --muted: #a2a7b0;
+    --line: #2b2f35;
+    --accent: #7cc4bc;
+    --accent-soft: #1d2b2a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --bg: #121417;
+      --surface: #1a1d21;
+      --ink: #e9e7e2;
+      --muted: #a2a7b0;
+      --line: #2b2f35;
+      --accent: #7cc4bc;
+      --accent-soft: #1d2b2a;
+    }
+  }
+  body { transition: background-color .25s, color .25s; }
+
+  /* Scrollbar matches the theme */
+  html { scrollbar-color: var(--line) var(--bg); scrollbar-width: thin; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--line); border-radius: 999px; border: 2px solid var(--bg); }
+  ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+  /* Theme switch: knob left = moon (dark), knob right = sun (light) */
+  .theme-switch {
+    position: absolute; top: 24px; right: 24px;
+    width: 60px; height: 32px; padding: 0; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--surface); cursor: pointer;
+  }
+  .theme-switch .knob {
+    position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%;
+    background: var(--accent); color: var(--bg); display: grid; place-items: center;
+    transition: transform .25s ease;
+  }
+  .theme-switch svg { width: 14px; height: 14px; }
+  .theme-switch .sun { display: none; }
+  .theme-switch[aria-checked="true"] .knob { transform: translateX(28px); }
+  .theme-switch[aria-checked="true"] .sun { display: block; }
+  .theme-switch[aria-checked="true"] .moon { display: none; }
+  .theme-switch:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .theme-switch .knob, body { transition: none; } }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 14px; border-radius: 8px; }
+  .skip:focus { left: 12px; }
+
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header.hero { padding: 72px 0 40px; position: relative; }
+  header.hero .wrap { position: relative; }
+  .hero-grid { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; }
+  .avatar {
+    width: 112px; height: 112px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent);
+    display: grid; place-items: center;
+    font: 600 38px/1 var(--serif); letter-spacing: 1px;
+    border: 1px solid var(--line); overflow: hidden; flex: none;
+  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  h1 { font: 600 clamp(2.2rem, 5vw, 3.1rem)/1.1 var(--serif); margin: 0 0 6px; letter-spacing: -0.01em; }
+  .role { font-size: 1.1rem; color: var(--muted); margin: 0; }
+  .loc { font-size: 0.95rem; color: var(--muted); margin: 6px 0 0; display: flex; align-items: center; gap: 6px; }
+  .status {
+    display: inline-flex; align-items: center; gap: 8px; margin-top: 14px;
+    font-size: 0.85rem; font-weight: 600; color: var(--accent);
+    background: var(--accent-soft); padding: 5px 12px; border-radius: 999px;
+  }
+  .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+
+  .links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 32px; }
+  .icon-link {
+    display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px;
+    color: var(--ink); opacity: 0.45; transition: opacity .15s, color .15s, transform .15s;
+  }
+  .icon-link svg { width: 26px; height: 26px; }
+  .icon-link:hover, .icon-link:focus-visible { opacity: 1; color: var(--accent); transform: translateY(-2px); }
+  .links .sep { width: 1px; height: 24px; background: var(--line); margin: 0 6px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 10px 16px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--surface);
+    color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 500;
+    transition: border-color .15s, transform .15s;
+  }
+  .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+
+  /* Sections */
+  main section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 {
+    display: flex; align-items: center; gap: 12px;
+    font: 700 0.9rem/1 var(--sans); text-transform: uppercase; letter-spacing: 0.14em;
+    color: var(--accent); margin: 0 0 24px;
+  }
+  h2::before { content: ""; width: 22px; height: 3px; border-radius: 2px; background: var(--accent); }
+  .lead { font-size: 1.15rem; margin: 0; max-width: 62ch; }
+
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 22px;
+  }
+  .card h3 { font: 600 1.15rem/1.3 var(--serif); margin: 0 0 4px; }
+  .card .stack { font-size: 0.82rem; color: var(--accent); font-weight: 600; margin: 0 0 10px; }
+  .badge { display: inline-block; vertical-align: middle; margin-left: 6px; font: 600 0.7rem/1 var(--sans); color: var(--accent); background: var(--accent-soft); padding: 4px 8px; border-radius: 999px; }
+  .card p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+
+  dl.skills { display: grid; grid-template-columns: 150px 1fr; gap: 12px 24px; margin: 0; }
+  dl.skills dt { font-weight: 600; }
+  dl.skills dd { margin: 0; color: var(--muted); }
+  .note { opacity: 0.6; font-size: 0.88em; font-style: italic; }
+
+  .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .row h3 { font: 600 1.15rem/1.3 var(--serif); margin: 0; }
+  .meta { color: var(--muted); font-size: 0.95rem; }
+
+  ul.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ul.plain li { display: flex; gap: 12px; }
+  ul.plain li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 0.7em; border-radius: 50%; background: var(--accent); }
+
+  ul.cert-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ul.cert-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-left: 18px; position: relative; }
+  ul.cert-list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  ul.cert-list strong { font-weight: 600; }
+  ul.cert-list span { color: var(--muted); font-size: 0.92rem; }
+  h3.sub { font: 600 0.95rem/1 var(--sans); margin: 26px 0 14px; color: var(--muted); }
+
+  footer { padding: 36px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  footer .row { align-items: center; }
+
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    header.hero { padding: 48px 0 28px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 18px; }
+    .avatar { width: 88px; height: 88px; font-size: 30px; }
+    .projects { grid-template-columns: 1fr; }
+    ul.cert-list li { flex-direction: column; gap: 0; }
+    .theme-switch { top: 0; right: 24px; }
+    dl.skills { grid-template-columns: 1fr; gap: 2px; }
+    dl.skills dd { margin-bottom: 12px; }
+  }
+  @media print {
+    .links, .skip, .theme-switch { display: none; }
+    body { background: #fff; color: #000; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <button id="theme-toggle" class="theme-switch" type="button" role="switch" aria-checked="true" aria-label="Toggle light and dark mode">
+      <span class="knob" aria-hidden="true">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </span>
+    </button>
+    <div class="hero-grid">
+      <div class="avatar"><img src="photo.jpg" alt="Photo of Hrushikesh M" width="112" height="112"></div>
+      <div>
+        <h1>Hrushikesh M</h1>
+        <p class="role">BCA Student · Web Development and AI</p>
+        <p class="loc">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          Mysuru, Karnataka, India
+        </p>
+        <span class="status">Open to internships and part-time roles</span>
+      </div>
+    </div>
+
+    <nav class="links" aria-label="Contact and profiles">
+      <a class="icon-link gmail" href="mailto:hrushi16mysore@gmail.com" aria-label="Email hrushi16mysore@gmail.com" title="Email">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 5.46v13.91c0 .9-.73 1.63-1.64 1.63h-3.81v-9.27L12 16.64l-6.55-4.91V21H1.64C.73 21 0 20.27 0 19.37V5.46c0-2.02 2.31-3.18 3.93-1.96L5.45 4.64 12 9.55l6.55-4.91 1.52-1.14C21.69 2.28 24 3.44 24 5.46z"/></svg>
+      </a>
+      <a class="icon-link" href="https://www.linkedin.com/in/hrushikesh-m-b063a23b7" target="_blank" rel="noopener" aria-label="LinkedIn profile" title="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      </a>
+      <a class="icon-link" href="https://github.com/Hrushi-M" target="_blank" rel="noopener" aria-label="GitHub profile" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+      </a>
+      <span class="sep" aria-hidden="true"></span>
+      <a class="icon-link" href="Hrushikesh_M_Resume.pdf" download aria-label="Download resume (PDF)" title="Download resume (PDF)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <p class="lead">Second-year BCA student with a 9.42 CGPA who turns ideas into working prototypes fast by pairing core CS fundamentals with AI-assisted development. Two-time hackathon podium finisher, looking for internships and part-time roles in web development and AI.</p>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <h3>Vision Guard</h3>
+        <p class="stack">Android prototype · AI-assisted</p>
+        <p>Privacy-first Android app using on-device face detection to warn when the phone is too close to the eyes, shield the screen from onlookers and track screen time.</p>
+      </article>
+      <article class="card">
+        <h3>Login After Dark</h3>
+        <p class="stack">Python · Flask · SQLite · PWA</p>
+        <p>Authentication anomaly detector and SOC dashboard that flags impossible travel and multi-device takeover, with a mobile PWA for one-tap authorize or block.</p>
+      </article>
+      <article class="card">
+        <h3>MediCore</h3>
+        <p class="stack">React · Vite · Tailwind · Express</p>
+        <p>Hospital ERP system with role-aware modules for patients, appointments, beds and the emergency queue, plus server-side validation. Built in 90 minutes.</p>
+      </article>
+      <article class="card">
+        <h3>Gayatri ECC Trust website <span class="badge">Launching soon</span></h3>
+        <p class="stack">PHP · MySQL · HTML · CSS · JS</p>
+        <p>Website built pro bono for an NGO, launching soon.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl class="skills">
+      <dt>AI development</dt><dd>AI-assisted coding with Claude Code, rapid prototyping, prompt design, agentic workflows</dd>
+      <dt>Languages</dt><dd>C, C++, Java, Python, JavaScript, PHP <span class="note">(coursework level)</span></dd>
+      <dt>Web and data</dt><dd>HTML5, CSS3, MySQL, SQLite; familiar with React, Node.js and Express</dd>
+      <dt>Tools</dt><dd>Git, GitHub, shell scripting</dd>
+      <dt>Core CS</dt><dd>Data structures and algorithms, operating systems, software engineering, cloud computing</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <div class="row">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <span class="meta">2025 to 2028 (expected)</span>
+    </div>
+    <div class="row">
+      <span>NIE First Grade College, Mysuru</span>
+      <span class="meta">CGPA 9.42 · SGPA 9.17, 9.67</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="achievements">
+    <h2 id="achievements">Achievements</h2>
+    <ul class="plain">
+      <li>2nd place, GSSS national-level product development competition</li>
+      <li>3rd place, SBRR Mahajana state-level hackathon</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="certifications">
+    <h2 id="certifications">Certifications</h2>
+    <ul class="cert-list">
+      <li><strong>Diploma in AI Powered Chatbot Development</strong><span>IISDT · 6 months · Apr 2026</span></li>
+      <li><strong>Python with Data Science and Machine Learning</strong><span>IISDT · 3 months · Apr 2026</span></li>
+      <li><strong>Claude Code 101</strong><span>Anthropic Academy · Oct 2026</span></li>
+    </ul>
+    <h3 class="sub">In progress</h3>
+    <ul class="cert-list">
+      <li><strong>Building AI Agents and Agentic Workflows</strong><span>IBM, Coursera</span></li>
+      <li><strong>IBM Full-Stack JavaScript Developer</strong><span>IBM, Coursera</span></li>
+      <li><strong>Google Cybersecurity Professional Certificate</strong><span>Google, Coursera</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <span>&copy; 2026 Hrushikesh M · Mysuru</span>
+    <a href="mailto:hrushi16mysore@gmail.com">hrushi16mysore@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
